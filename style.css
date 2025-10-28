@@ -1,0 +1,206 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+}
+ html, body{
+    height: 100%;
+    width: 100%;
+ }
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+ }
+ #nav3{
+    height: 50px;
+    width: 100%;
+    background-color: black;}
+ #nav{
+    height: 50px;
+    color: white;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    gap: 25px;
+    background-color: rgb(28, 26, 26);
+    
+ }
+ #nav h4{
+    font-weight: 100;
+ }
+ 
+ #nav2{
+    height: 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(50, 48, 48);
+ }
+ #nav2 a{
+    color: rgb(177, 177, 181);
+
+ }
+#center{
+        height: 100%;
+        width: 100%;
+        color: white;
+        
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        background-image: url("https://www.apple.com/v/iphone-17-pro/b/images/overview/welcome/hero__bdntboqignj6_medium_2x.jpg");
+        background-position: top;
+        background-size: cover;
+
+}
+#center #links button{
+    background-color: royalblue;
+    border: none;
+    color: white;
+    padding: 15px 20px;
+    margin: 10px;
+    border-radius: 50px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 250%;
+    
+}
+#center #links button:hover{
+    background-color: rgb(215, 215, 225);
+    transition: 0.5s;
+    color: black;
+}
+#Air{
+    height: 70%;
+    width: 100%;
+    text-align: center;
+    padding-top: 50px;
+    background-image: url("https://www.apple.com/v/home/ci/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_mediumtall.jpg");
+    background-size: cover;
+    background-position: center;
+    
+}
+#Air>h1{
+    font-size: 60px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+#Air h4{
+    font-size: 25px;
+    font-weight: 200;
+    
+}
+#Air #links2 button{
+    background-color: royalblue;
+    border: none;
+    color: white;
+    padding: 15px 20px;
+    margin: 10px;
+    border-radius: 50px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 20px;
+    
+}
+#Air #links2 button:hover{
+    background-color: rgb(215, 215, 225);
+    transition: 0.5s;
+    color: black;
+}
+#Mac{
+    height: 100%;
+    width: 100%;
+    text-align: center;
+    margin-top: 250px;
+    padding-top: 25px;
+    background-image: url("https://www.apple.com/v/home/ci/images/heroes/macbook-pro-m5/hero_macbook_pro_m5__fjgmapbkxo2u_mediumtall.jpg");
+    background-size:contain;
+    background-position: center;
+    color: white;
+    
+}
+#Mac>h1{
+    font-size: 60px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+#Mac h4{
+    font-size: 25px;
+    font-weight: 400;
+    
+}
+#Mac #links3 Button{
+    background-color: royalblue;
+    border:none;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    font-size: 15px;
+    margin-top: 15px;
+}
+#Mac #links3 Button:hover{
+    background-color: rgb(215, 215, 225);
+    transition: 0.5s;
+    color: black;
+}
+#Bottom{
+    height: 600px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+}
+#Bottom #watch{
+    height: 100%;
+    width: 50%;
+    border: 10px solid white;
+    color: black;
+    background-image: url("https://www.apple.com/in/apple-watch-series-11/images/overview/highlights/highlights_sleep_score__dl1y2j6kkouq_medium_2x.jpg");
+    background-size: cover;
+    background-position: center; 
+    
+}
+#Bottom #watch h1{
+    padding-top: 25px;
+    font-weight: 500;
+}
+#Bottom #watch h4{
+    font-weight: 100;
+    padding-top: 8px;}
+
+#Bottom #ipad{
+    height: 100%;
+    width: 50%;
+    text-align: center;
+    border: 10px solid white;
+    background-image: url("https://www.apple.com/v/ipad-pro/au/images/overview/closer-look/space-black/slide_3A__fmel0mesnxqq_medium_2x.jpg");
+    color: white;
+}
+#Bottom #ipad h1{
+    padding-top: 25px;
+    font-weight: 600;
+}
+#Bottom #ipad h4{
+    font-weight: 200;
+    padding-top: 2px;
+}
+#Bottom button{
+    background-color: royalblue;
+    border:none;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    font-size: 15px;
+    margin-top: 10px;
+}
+#Bottom button:hover{
+    background-color: rgb(215, 215, 225);
+    transition: 0.5s;
+    color: black;
+}
